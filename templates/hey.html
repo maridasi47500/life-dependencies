@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block montitre %}
+debut de mes mots: bienvenue
+{% endblock %}
+{% block content %}
+<h1># life-dependencies</h1>
+{% for x in users | reverse %}
+ <li>{{ x["first_name"]  }}</li>
+
+{% endfor %} 
+fin de mes mots : le terminal ou console ou shell est il disponible ou occupé  ?
+à quelle date quelquun a commencé à télécharger les dependencies /a fini , combien de temps ça a pris/ça aura pris ?
+le processus a été arrêté ou finalement il a fini ?
+{% endblock %}
+{% block liens %}
+<a href="/">welcome</a>
+{% endblock %}
+<a href="/add_one_user"> add one user</a><a href="/add_one_country"> add one country</a><a href="/add_one_dependency"> add one dependency</a><a href="/add_one_dependency_data"> add one dependency_data</a><a href="/add_one_package"> add one package</a><a href="/add_one_package_data"> add one package_data</a><a href="/add_one_commandline_load_dependency"> add one commandline_load_dependency</a><a href="/add_one_commandline_load_package"> add one commandline_load_package</a><a href="/add_one_terminal_console"> add one terminal_console</a><a href="/add_one_terminal_console_status"> add one terminal_console_status</a>
